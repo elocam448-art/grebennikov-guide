@@ -55,23 +55,62 @@
 
 @layer components {
   .btn-primary {
-    @apply bg-accent text-accent-foreground hover:bg-accent/90 active:scale-95 transition-all duration-200;
+    background-color: hsl(var(--accent));
+    color: hsl(var(--accent-foreground));
+    transition: all 0.2s;
+  }
+
+  .btn-primary:hover {
+    opacity: 0.9;
+  }
+
+  .btn-primary:active {
+    transform: scale(0.95);
   }
 
   .btn-secondary {
-    @apply bg-muted text-muted-foreground hover:bg-muted/80 active:scale-95 transition-all duration-200;
+    background-color: hsl(var(--muted));
+    color: hsl(var(--muted-foreground));
+    transition: all 0.2s;
+  }
+
+  .btn-secondary:hover {
+    opacity: 0.8;
+  }
+
+  .btn-secondary:active {
+    transform: scale(0.95);
   }
 
   .btn-outline {
-    @apply border border-slate-200 hover:bg-muted active:scale-95 transition-all duration-200;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s;
+  }
+
+  .btn-outline:hover {
+    background-color: hsl(var(--muted));
+  }
+
+  .btn-outline:active {
+    transform: scale(0.95);
   }
 
   .card-elevated {
-    @apply bg-card shadow-refined hover:shadow-elevated transition-shadow duration-300;
+    background-color: hsl(var(--card));
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s;
+  }
+
+  .card-elevated:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
   }
 
   .container {
-    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+    max-width: 80rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
 
   .animate-fade-in {
