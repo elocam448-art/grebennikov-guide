@@ -22,15 +22,6 @@
     --input: 210 8% 92%;
     --ring: 220 90% 56%;
     --radius: 0.5rem;
-    
-    /* Grebennikov brand colors */
-    --primary-blue: 220 90% 56%;
-    --primary-dark: 220 15% 18%;
-    --accent-gold: 45 93% 62%;
-    --accent-copper: 25 85% 50%;
-    --success: 142 71% 45%;
-    --warning: 38 92% 50%;
-    --error: 0 84% 60%;
   }
 
   .dark {
@@ -51,12 +42,9 @@
     --ring: 220 90% 56%;
   }
 
-  * {
-    @apply border-border;
-  }
-
   body {
-    @apply bg-background text-foreground;
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
     font-family: 'Lato', sans-serif;
   }
 
@@ -75,19 +63,11 @@
   }
 
   .btn-outline {
-    @apply border border-border hover:bg-muted active:scale-95 transition-all duration-200;
+    @apply border border-slate-200 hover:bg-muted active:scale-95 transition-all duration-200;
   }
 
   .card-elevated {
     @apply bg-card shadow-refined hover:shadow-elevated transition-shadow duration-300;
-  }
-
-  .shadow-refined {
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  }
-
-  .shadow-elevated {
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
   }
 
   .container {
@@ -108,6 +88,14 @@
 }
 
 @layer utilities {
+  .shadow-refined {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+
+  .shadow-elevated {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  }
+
   @keyframes fadeIn {
     from {
       opacity: 0;
