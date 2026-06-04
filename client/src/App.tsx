@@ -6,6 +6,8 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 import { HoverboardDashboard } from "./pages/HoverboardDashboard";
+import { HoverboardGuide } from "./pages/HoverboardGuide";
+import { ComprehensiveGuide } from "./pages/ComprehensiveGuide";
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
@@ -13,6 +15,8 @@ function Router() {
     <Switch>
       <Route path={"/"} component={Home} />
       <Route path={"/hoverboard"} component={HoverboardDashboard} />
+      <Route path={"/guide"} component={HoverboardGuide} />
+      <Route path="/comprehensive-guide" component={ComprehensiveGuide} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
